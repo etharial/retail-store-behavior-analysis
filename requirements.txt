@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-learn
+# Optional (if you want the themed UI):
+# ttkbootstrap
